@@ -1,0 +1,14 @@
+{
+  "name": "payroll-cost-canada",
+  "version": "1.0.0",
+  "description": "A $60,000 salary costs more than $60,000. See the employer's real cost with CPP, EI, EHT and vacation pay.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/payroll-cost-canada/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

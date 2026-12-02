@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Turns a salary or hourly rate into the full yearly employer cost",
+    "Works out employer CPP, CPP2 and EI with the 2026 limits, in one editable RATES block",
+    "Adds Ontario EHT only for the payroll above the $1,000,000 exemption",
+    "Shows vacation pay, benefits and equipment as separate lines with a donut chart",
+    "Gives cost as a share of pay and cost per hour worked"
+  ],
+  "how": "CPP is `5.95% x (min(pay, 74600) - 3500)`, CPP2 is `4% x (min(pay, 85000) - 74600)`, and EI is `1.4 x 1.63% x min(pay, 68900)`. EHT is `1.95% x (payroll - 1,000,000)`, counted only as the increase caused by the hire. Cost per hour is the total cost divided by hours a week x 52.",
+  "topics": ["payroll", "canada", "employer-costs", "personal-finance"]
+}
